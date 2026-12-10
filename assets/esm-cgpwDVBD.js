@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-DbJ-29ch.js","./dist-CRL8OeUf.js"])))=>i.map(i=>d[i]);
+import{i as e}from"./dist-CRL8OeUf.js";import{t}from"./preload-helper-DUTjbZNf.js";var n=e(`Preferences`,{web:()=>t(()=>import(`./web-DbJ-29ch.js`).then(e=>new e.PreferencesWeb),__vite__mapDeps([0,1]),import.meta.url)});export{n as Preferences};
